@@ -14,3 +14,15 @@ manager.add_product(p3)
 manager.show_products()
 
 print("Total inventory value:", manager.total_inventory_value())
+
+from cart import Cart
+
+cart = Cart()
+
+cart.add_to_cart(p1)
+cart.add_to_cart(p2)
+cart.add_to_cart(p3)
+
+cart.show_cart()
+
+print("Total cart value:", cart.calculate_total())
